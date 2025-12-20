@@ -27,10 +27,37 @@ I enjoy turning complex requirements into simple, elegant solutions.
 ---
 
 ## 🚀 Featured Projects
-- **MERN E-Commerce Platform** – Authentication, product management, admin panel  
-- **WhatsApp Clone** – Real-time UI, chat features  
-- **Admin Dashboard** – Role-based access, analytics  
-- **Authentication System** – JWT & Passport.js based login  
+
+- **🏢 Real Estate Property Platform (MERN)**
+  - Property listing, project management, admin approval system
+  - Secure authentication, role-based access (Admin / User)
+  - Modern dashboard with clean UI
+
+- **🎓 AI-Based Student Career Path Generator**
+  - AI-powered career recommendations based on student interests & skills
+  - Personalized career roadmap generation
+  - Responsive UI with real-time results
+
+- **🛒 MERN E-Commerce Platform**
+  - Authentication & authorization
+  - Product management, cart, checkout
+  - Admin panel for orders & users
+
+- **💬 WhatsApp Clone**
+  - Real-time chat UI
+  - Modern messaging interface
+  - Responsive design for all devices
+
+- **📊 Admin Dashboard System**
+  - Role-based access control
+  - Analytics, tables, and charts
+  - Scalable backend architecture
+
+- **🔐 Authentication System**
+  - JWT & Passport.js based login system
+  - Secure protected routes
+  - Best practices for auth & sessions
+
 
 ---
 
