@@ -6,13 +6,14 @@
 
 ## Live projects
 
-| Project | What it is |
+| | |
 |---|---|
-| [TripBuzz](https://tripbuzz.live) | My own Pachmarhi travel brand, with a 3D scroll experience and WhatsApp enquiries |
-| [Siliguri Properties](https://siliguriproperties.com) | Property portal to buy, sell and rent, with search and filters |
-| [Amazing Namaste Foundation](https://amazingnamastefoundation.com) | Cultural foundation website for Northeast India |
-| [SS Design Studio](https://ssdesignstudio.co.in) | Portfolio site for an architecture and interior design studio |
-| [JagoCoach](https://jagocoach.com) | Life coaching website with programmes and call booking |
+| [![TripBuzz](images/tripbuzz.jpg)](https://tripbuzz.live) | [![Siliguri Properties](images/siliguri-properties.jpg)](https://siliguriproperties.com) |
+| **[TripBuzz](https://tripbuzz.live)**: my own Pachmarhi travel brand, with a 3D scroll experience and WhatsApp enquiries | **[Siliguri Properties](https://siliguriproperties.com)**: property portal to buy, sell and rent, with search and filters |
+| [![Amazing Namaste Foundation](images/amazing-namaste.jpg)](https://amazingnamastefoundation.com) | [![SS Design Studio](images/ss-design-studio.jpg)](https://ssdesignstudio.co.in) |
+| **[Amazing Namaste Foundation](https://amazingnamastefoundation.com)**: cultural foundation website for Northeast India | **[SS Design Studio](https://ssdesignstudio.co.in)**: portfolio site for an architecture and interior design studio |
+
+Also live: [JagoCoach](https://jagocoach.com), a life coaching website with programmes and call booking.
 
 *All except TripBuzz were built while I was working at Falverra.*
 
@@ -20,10 +21,10 @@ I am also building **pharmacy management software** covering billing, stock, cus
 
 ## Code you can read here
 
-- [**buckssauce**](https://github.com/purandubey1011/buckssauce): animated product site with GSAP, Three.js and GLSL shaders
+- [**buckssauce**](https://github.com/purandubey1011/buckssauce): animated product site with GSAP, Three.js and GLSL shaders ([live demo](https://buckssauce-one.vercel.app))
 - [**aicareerbackend**](https://github.com/purandubey1011/aicareerbackend): Node.js API that creates career guidance for students with OpenAI
 - [**UBER-CLONE**](https://github.com/purandubey1011/UBER-CLONE): MERN app with separate JWT login for riders and captains
-- [**movieappreact**](https://github.com/purandubey1011/movieappreact): movie and TV browser with React and Redux Toolkit
+- [**movieappreact**](https://github.com/purandubey1011/movieappreact): movie and TV browser with React and Redux Toolkit ([live demo](https://movieappreact-rho.vercel.app))
 
 ## Tech stack
 
