@@ -4,6 +4,10 @@
 
 📍 Pipariya, Madhya Pradesh, India · 🟢 Open to remote work, available immediately
 
+### [Take the train through my portfolio: purandubey.netlify.app](https://purandubey.netlify.app)
+
+[![My portfolio: a 3D night train where every coach is a project](images/portfolio.jpg)](https://purandubey.netlify.app)
+
 ## Live projects
 
 | | |
@@ -21,6 +25,7 @@ I am also building **pharmacy management software** covering billing, stock, cus
 
 ## Code you can read here
 
+- [**purandubey**](https://github.com/purandubey1011/purandubey): this portfolio, a 3D train scene drawn in code with Three.js and GLSL ([live](https://purandubey.netlify.app))
 - [**buckssauce**](https://github.com/purandubey1011/buckssauce): animated product site with GSAP, Three.js and GLSL shaders ([live demo](https://buckssauce-one.vercel.app))
 - [**aicareerbackend**](https://github.com/purandubey1011/aicareerbackend): Node.js API that creates career guidance for students with OpenAI
 - [**UBER-CLONE**](https://github.com/purandubey1011/UBER-CLONE): MERN app with separate JWT login for riders and captains
