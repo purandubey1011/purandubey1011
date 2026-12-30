@@ -2,7 +2,7 @@
 
 **Full Stack MERN Developer with 5 years of experience.** I build web apps, 3D websites and custom business software, from the first screen to the database.
 
-📍 Pipariya, Madhya Pradesh, India · 🟢 Open to remote work, available immediately
+📍 Pipariya, Madhya Pradesh, India · 🟢 I take freelance projects: websites, apps and custom software
 
 ### [Take the train through my portfolio: purandubey.netlify.app](https://purandubey.netlify.app)
 
